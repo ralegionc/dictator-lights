@@ -1,0 +1,18 @@
+diagnostic,value
+"2013 jump, VIIRS-based minus DMSP, sd (log points)",0.5716603800698222
+"2013 jump, correlation with FiW",0.4160142228194063
+"2013 jump, correlation with ln lights",-0.5416242716153572
+"2013 levels, correlation DMSP vs VIIRS-based (logs)",0.9595776382559644
+ln_ntl7 growth 2014-2024: median (log points),0.7266621178334209
+ln_ntl7 growth 2014-2024: correlation with FiW,0.30331106554809506
+ln_ntl7 growth 2014-2024: correlation with initial brightness,-0.5924251481121028
+ln_ntl7 growth 2014-2024: correlation with initial income,-0.6258522722368823
+ln_rad growth 2014-2024: median (log points),0.39650147357033205
+ln_rad growth 2014-2024: correlation with FiW,0.3109846033526173
+ln_rad growth 2014-2024: correlation with initial brightness,-0.3007936387081642
+ln_rad growth 2014-2024: correlation with initial income,-0.4824688940576887
+"2014-2024 year-to-year agreement, VIIRS-based DN vs radiance (country and year effects removed)",0.0724828302821998
+"2014-2024 decade growth agreement across countries, VIIRS-based DN vs radiance",0.7199598056340074
+"2015 radiance, Version 2 vs Version 1 composite, correlation (logs)",0.9989473922257925
+"2015 radiance, Version 2 / Version 1, median ratio",0.987600276053795
+"2015 radiance, Version 2 vs masked Version 1, correlation (logs)",0.9976613053757165
