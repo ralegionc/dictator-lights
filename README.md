@@ -16,6 +16,8 @@ This project rebuilds his main table from public data, then re-runs it on data h
 
 ## Data
 
+> The raw inputs are not in this repository. [DATA.md](DATA.md) records exactly which files were used, with sizes and fingerprints, and how to re-fetch them.
+
 | What | Source |
 |---|---|
 | Night lights 1992 to 2024 | Li, Zhou, Zhao and Zhao (2020), harmonized DMSP and VIIRS, figshare 9828827 version 10. Intercalibrated DMSP for 1992 to 2013, VIIRS converted to DMSP-like digital numbers (0 to 63) for 2014 to 2024, 30 arc-second grid |
